@@ -1,11 +1,11 @@
 #  Welcome to the Darrot-OS wiki!
 
 ## Each page has commands for different terminals
-### [Root terminal (MAIN)](https://github.com/)
+### [Root terminal (MAIN)](https://github.com/daniel071/Darrot-OS/wiki/Root-terminal)
 
-### [Entertainment terminal](https://github.com/)
+### [Entertainment terminal](https://github.com/daniel071/Darrot-OS/wiki/Entertainment-terminal)
 
-### [Productivity terminal](https://github.com/)
+### [Productivity terminal](https://github.com/daniel071/Darrot-OS/wiki/Productivity-terminal)
 
 
 ## DarrotOS 0.1.1 system information
