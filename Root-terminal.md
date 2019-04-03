@@ -5,7 +5,7 @@
 * /entertainment: Brings up the entertainment terminal
 * /sysinfo: Brings up system information
 * /calculator: Opens a basic calculator that can do simple arithmetic math
-* /shutdown: Shuts down the terminal
+* /shutdown: Closes the terminal and all others
 * /setinfo: Sets information about your name and age
 * /info: Retrieves information about your name and age
 * /time: Retrieves current time
