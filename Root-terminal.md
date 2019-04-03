@@ -1,0 +1,12 @@
+## Information about commands
+
+* /productivity: Brings up the productivity terminal
+* /entertainment: Brings up the entertainment terminal
+* /sysinfo: Brings up system information
+* /calculator: Opens a basic calculator that can do simple arithmetic math
+* /shutdown: Shuts down the terminal
+* /setinfo: Sets information about your name and age
+* /info: Retrieves information about your name and age
+* /time: Retrieves current time
+* /date: Retrieves current date
+* /setPass: Change/Modify your password
