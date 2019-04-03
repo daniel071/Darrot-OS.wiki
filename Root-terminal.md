@@ -1,5 +1,6 @@
 ## Information about commands
 
+* /help: Redirects you to this wiki page
 * /productivity: Brings up the productivity terminal
 * /entertainment: Brings up the entertainment terminal
 * /sysinfo: Brings up system information
