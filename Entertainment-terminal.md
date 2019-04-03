@@ -3,7 +3,7 @@
 
 ## Commands:
 * /help: Redirects you to this wiki page
-* /shutdown: Shuts down the terminal
+* /shutdown: Closes the terminal
 * /games: Opens up games terminal
 
 ## Commands in Games terminal:
